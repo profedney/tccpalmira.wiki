@@ -53,3 +53,10 @@ Componentes do grupo:
 * Gabriel Henrique de Sena Silva 
 
 Tema do TCC: Cidade Inteligente (C.A)
+
+## Grupo: Mídia Hacker
+
+* Wagner Willian Santos
+* Otavio Marques Domingos
+
+Tema do TCC: Indefinido
