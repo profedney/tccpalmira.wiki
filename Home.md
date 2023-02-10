@@ -43,3 +43,13 @@ Componentes do grupo:
 * Kauan Enthony Martins Silva 
 
 Tema do TCC: Inclusão Digital de Idosos
+
+## Grupo: ERRO 177
+
+Componentes do grupo: 
+
+* Amanda Terezinha Melo de Souza
+* Gabrielly Silva do Nascimento
+* Gabriel Henrique de Sena Silva 
+
+Tema do TCC: Cidade Inteligente (C.A)
