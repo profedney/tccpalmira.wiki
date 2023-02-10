@@ -33,3 +33,13 @@ Componentes do grupo:
 * Thiago Dantas Rodrigues da Silva
 
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
+
+## Grupo: 
+
+Componentes do grupo: oldtech
+
+* Amanda Grazieli da Silva
+* Ana Julia Lopes Daboin
+* Kauan Enthony Martins Silva 
+
+Tema do TCC: Inclusão Digital de Idosos
