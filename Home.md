@@ -90,3 +90,12 @@ Componentes do grupo:
 * Kauê Silva 
 
 Tema do TCC: indefinido
+
+## Grupo: G.J.N
+
+Componentes do grupo: 
+* Gabriel Rodrigues Dos Santos 
+* João Vitor de Cerqueira
+* Nicolas Assunção Moreira 
+
+Tema do TCC: Indefinido
