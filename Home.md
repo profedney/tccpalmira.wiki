@@ -80,3 +80,13 @@ Componentes do grupo:
 * Ana Alice Melo
 
 Tema do TCC: Indefinido
+
+## Grupo: JKJ
+
+Componentes do grupo: 
+
+* Julia Brunetti
+* Julia Lopes 
+* Kauê Silva 
+
+Tema do TCC: indefinido
