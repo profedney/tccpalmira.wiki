@@ -1,0 +1,1 @@
+pagina wiki TCC Palmira: [https://github.com/profedney/tccpalmira/wiki](https://github.com/profedney/tccpalmira/wiki)
