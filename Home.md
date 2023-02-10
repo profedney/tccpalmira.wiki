@@ -12,7 +12,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-## Grupo #1
+## Grupo: Code Wizards
 
 Componentes do grupo:
 
@@ -22,7 +22,14 @@ Componentes do grupo:
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
 
-
-
-
 Internet interplanetário
+
+## Grupo: The Farmers
+
+Componentes do grupo:
+
+* Bruna Gonçalves da Cruz
+* Raquel Honorato Santana
+* Thiago Dantas Rodrigues da Silva
+
+Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
