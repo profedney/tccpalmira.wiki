@@ -34,9 +34,9 @@ Componentes do grupo:
 
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
 
-## Grupo: 
+## Grupo: Oldtech
 
-Componentes do grupo: oldtech
+Componentes do grupo: 
 
 * Amanda Grazieli da Silva
 * Ana Julia Lopes Daboin
