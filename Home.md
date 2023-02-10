@@ -60,3 +60,13 @@ Tema do TCC: Cidade Inteligente (C.A)
 * Otavio Marques Domingos
 
 Tema do TCC: Indefinido
+
+## Grupo: SSCP BESTS
+
+Componentes do grupo: 
+
+* Isabelly Lima Rabelo
+* Thaiany de Souza Furlan
+*  Giovanna Maria Carvalho Rodrigues
+
+Tema do TCC: Indefinido
