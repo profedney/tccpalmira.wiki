@@ -22,7 +22,7 @@ Componentes do grupo:
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
 
-Internet interplanetário
+
 
 ## Grupo: The Farmers
 
