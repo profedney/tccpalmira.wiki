@@ -12,7 +12,7 @@ Componentes do grupo:
 
 Tema do TCC:
 
-Grupo #1
+## Grupo #1
 
 Componentes do grupo:
 
