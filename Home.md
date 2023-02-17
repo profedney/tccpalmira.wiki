@@ -1,4 +1,4 @@
-# Lista de Grupos do TCC da Escola Marta
+# Lista de Grupos do TCC da Escola Palmira
 
 
 
