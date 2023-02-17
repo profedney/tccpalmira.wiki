@@ -19,6 +19,7 @@ Componentes do grupo:
 * Abner Jezrrel
 * Deivid Gomes Minelli
 * Lucas Moreno Lacerda
+* wagner willian
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
 
