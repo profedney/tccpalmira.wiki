@@ -2,15 +2,7 @@
 
 
 
-## Grupo: The Winners
 
-Componentes do grupo:
-
-* Fulano Silva
-* Beltrano Silva
-* Ciclano Silva
-
-Tema do TCC:
 
 ## Grupo: Code Wizards
 
