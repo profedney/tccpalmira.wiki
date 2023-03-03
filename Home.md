@@ -32,6 +32,8 @@ Componentes do grupo:
 * Bruna Gonçalves da Cruz
 * Raquel Honorato Santana
 * Thiago Dantas Rodrigues da Silva
+*Gabriel Rodrigues dos Santos
+https://docs.google.com/document/d/1ZjhuAJyu7GvXNDy_TJZ_ZWEuKX-HIB0lPn84PcJUgUs/edit?usp=sharing
 
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
 
