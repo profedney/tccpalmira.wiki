@@ -82,15 +82,16 @@ Componentes do grupo:
 
 Tema do TCC: Indefinido
 
-## Grupo: JKJ
+## Grupo: JJKP
 
 Componentes do grupo: 
 
 * Julia Brunetti
 * Julia Lopes 
 * Kauê Silva 
+* Pedro Henrique
 
-Tema do TCC: indefinido
+Tema do TCC: Inteligência Artificial e suas contribuições para a área.
 
 ## Grupo: G.J.N
 
