@@ -42,22 +42,18 @@ Tema do TCC: Inclusão Digital de Idosos
 LINK DO TRABALHO : https://docs.google.com/document/d/1mU_dhIZyPeT3exC4PAlh18WB8voALPle/edit?usp=sharing&ouid=112504508246499275782&rtpof=true&sd=true
 
 
-## Grupo: ERRO 177
+## Grupo: ERRO 17715
 
 Componentes do grupo: 
 
 * Amanda Terezinha Melo de Souza
 * Gabrielly Silva do Nascimento
-* Gabriel Henrique de Sena Silva 
+* Gabriel Henrique de Sena Silva
+* Otavio Marques Domingos 
 
-Tema do TCC: Cidade Inteligente (C.A)
+Tema do TCC: Crimes Digital
+link TCC: https://docs.google.com/document/d/1Jk1B6jC0Y7OCp9qYVQmIITwgLchP9jSt/edit?usp=sharing&ouid=107458074042547043454&rtpof=true&sd=true
 
-## Grupo: Mídia Hacker
-
-* Wagner Willian Santos
-* Otavio Marques Domingos
-
-Tema do TCC: Indefinido
 
 ## Grupo: Visionários
 
