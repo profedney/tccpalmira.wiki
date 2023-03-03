@@ -39,6 +39,9 @@ Componentes do grupo:
 
 Tema do TCC: Inclusão Digital de Idosos
 
+LINK DO TRABALHO : https://docs.google.com/document/d/1mU_dhIZyPeT3exC4PAlh18WB8voALPle/edit?usp=sharing&ouid=112504508246499275782&rtpof=true&sd=true
+
+
 ## Grupo: ERRO 177
 
 Componentes do grupo: 
