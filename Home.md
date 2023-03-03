@@ -72,8 +72,9 @@ Componentes do grupo:
 * Thaiany de Souza Furlan
 *  Giovanna Maria Carvalho Rodrigues
 *  Thiago Rodrigues Chagas
-
 Tema do TCC: Uso da informatica na educação 
+
+https://docs.google.com/document/d/1TQJ_z8Y0qvg_7bPV411Rp34FAy2go51z/edit?usp=sharing&ouid=116285988170928191339&rtpof=true&sd=true 
 
 ## Grupo: M.J.A
 
