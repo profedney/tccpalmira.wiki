@@ -64,15 +64,16 @@ Tema do TCC: Cidade Inteligente (C.A)
 
 Tema do TCC: Indefinido
 
-## Grupo: SSCP BESTS
+## Grupo: Visionários
 
 Componentes do grupo: 
 
 * Isabelly Lima Rabelo
 * Thaiany de Souza Furlan
 *  Giovanna Maria Carvalho Rodrigues
+*  Thiago Rodrigues Chagas
 
-Tema do TCC: Indefinido
+Tema do TCC: Uso da informatica na educação 
 
 ## Grupo: M.J.A
 
