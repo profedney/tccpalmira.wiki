@@ -25,6 +25,7 @@ Componentes do grupo:
 * Raquel Honorato Santana
 * Thiago Dantas Rodrigues da Silva
 * Gabriel Rodrigues dos Santos
+
 https://docs.google.com/document/d/1ICAc16lxzGDP2lJN4NrJk5P3iKBpnnW8/edit?usp=sharing&ouid=106368247564340908351&rtpof=true&sd=true
 
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
