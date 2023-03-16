@@ -53,8 +53,7 @@ Componentes do grupo:
 * Otavio Marques Domingos 
 
 Tema do TCC: Crimes Digital
-link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgSgDR8FB_OhN2FiP?e=m1NW8t
-
+link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
 ## Grupo: Visionários
 
 Componentes do grupo: 
