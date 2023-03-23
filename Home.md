@@ -26,9 +26,8 @@ Componentes do grupo:
 * Thiago Dantas Rodrigues da Silva
 * Gabriel Rodrigues dos Santos
 
-https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
-
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
+https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
 
 ## Grupo: Oldtech
 
