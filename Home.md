@@ -68,8 +68,8 @@ https://docs.google.com/document/d/1TQJ_z8Y0qvg_7bPV411Rp34FAy2go51z/edit?usp=sh
 Componentes do grupo: 
 
 * Melissa lima
-* Julia Gomes
-*  Thiago Rodrigues Chagas
+* Julia Gomes(gerente projeto)
+* Thiago Rodrigues Chagas
 * João Vitor Cerqueira
 
 Tema do TCC: Indefinido
