@@ -45,7 +45,7 @@ LINK DO TRABALHO : https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7Fq
 Componentes do grupo: 
 
 * Amanda Terezinha Melo de Souza
-* Gabrielly Silva do Nascimento
+* Gabrielly Silva do Nascimento(gerente projeto)
 * Gabriel Henrique de Sena Silva
 * Otavio Marques Domingos 
 
