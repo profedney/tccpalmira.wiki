@@ -8,10 +8,10 @@
 
 Componentes do grupo:
 
-* Abner Jezrrel
-* Deivid Gomes Minelli
-* Lucas Moreno Lacerda (gerente projeto)
-* wagner willian
+* Abner Jezrrel - Redator A
+* Deivid Gomes Minelli - Designer B
+* Lucas Moreno Lacerda (Gerente de Projeto) - Programador
+* Wagner Willian - Redator B
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
 Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
