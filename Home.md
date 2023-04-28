@@ -9,7 +9,7 @@
 Componentes do grupo:
 
 * Abner Jezrrel - Redator A
-* Deivid Gomes Minelli - Designer B
+* Deivid Gomes Minelli - Designer
 * Lucas Moreno Lacerda (Gerente de Projeto) - Programador
 * Wagner Willian - Redator B
 
