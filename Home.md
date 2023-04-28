@@ -59,8 +59,8 @@ link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
 
 Componentes do grupo: 
 
-* Isabelly Lima Rabelo
-* Thaiany de Souza Furlan
+* Isabelly Lima Rabelo(projeto do jogo)
+* Thaiany de Souza Furlan(pesquisa)
 * Giovanna Maria Carvalho Rodrigues(gerente de projeto)
 
 Tema do TCC: Uso da informatica na educação 
