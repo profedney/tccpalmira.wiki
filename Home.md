@@ -57,7 +57,7 @@ Componentes do grupo:
 
 * Isabelly Lima Rabelo
 * Thaiany de Souza Furlan
-*  Giovanna Maria Carvalho Rodrigues
+* Giovanna Maria Carvalho Rodrigues(gerente de projeto)
 
 Tema do TCC: Uso da informatica na educação 
 
