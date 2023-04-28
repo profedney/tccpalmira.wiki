@@ -81,7 +81,7 @@ Componentes do grupo:
 * Julia Brunetti
 * Julia Lopes 
 * Kauê Silva 
-* Pedro Henrique
+* Pedro Henrique( gerente projeto)
 
 Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
 
