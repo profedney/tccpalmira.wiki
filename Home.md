@@ -80,9 +80,9 @@ Tema do TCC: Vazamento de Informações Online
 
 https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBwRtzsW2WnB1Ca8GISMbeFg?e=puqRfa
 
-*Gerente de Projetos: Julia de Souza Gomes
-*Digitadores: Melissa de Campos, João Vitor de Cerqueira
-*Pesquisador: Thiago Rodriguês
+* *Gerente de Projetos: Julia de Souza Gomes
+* *Digitadores: Melissa de Campos, João Vitor de Cerqueira
+* *Pesquisador: Thiago Rodriguês
 
 ## Grupo: J.J.K.P.
 
