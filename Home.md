@@ -76,7 +76,10 @@ Componentes do grupo:
 * Thiago Rodrigues Chagas
 * João Vitor Cerqueira
 
-Tema do TCC: Indefinido
+Tema do TCC: Vazamento de Informações Online
+
+https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao_sp_gov_br/EbgsAzOhMnRAvmfXAeu-zCcBwRtzsW2WnB1Ca8GISMbeFg?e=puqRfa
+
 
 ## Grupo: J.J.K.P.
 
