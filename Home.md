@@ -22,7 +22,7 @@ Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcb
 Componentes do grupo:
 
 * Bruna Gonçalves da Cruz
-* Raquel Honorato Santana
+* Raquel Honorato Santana (gerente projeto)
 * Thiago Dantas Rodrigues da Silva
 * Gabriel Rodrigues dos Santos
 
