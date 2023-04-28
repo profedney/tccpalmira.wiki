@@ -55,7 +55,7 @@ Componentes do grupo:
 
 Tema do TCC: Crimes Digital
 link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
-## Grupo: Visionários
+## Grupo: Visionárias
 
 Componentes do grupo: 
 
