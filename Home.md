@@ -29,6 +29,10 @@ Componentes do grupo:
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
 https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
 
+* Gerente de projeto: Raquel
+* Digitador: Gabriel Rodrigues
+* Designers de gráfico: Bruna e Thiago Dantas 
+
 ## Grupo: Oldtech
 
 Componentes do grupo: 
