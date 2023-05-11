@@ -55,6 +55,7 @@ Componentes do grupo:
 
 Tema do TCC: Crimes Digital
 link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
+Link Kanbam: https://trello.com/invite/b/B20arR17/ATTI38071bb915f9b1ca0fafee86a2267cfd6525BE8B/tcc-erro-17715
 ## Grupo: Visionárias
 
 Componentes do grupo: 
