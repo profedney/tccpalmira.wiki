@@ -88,9 +88,9 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 
 Componentes do grupo: 
 
-* Julia Brunetti
-* Julia Lopes 
-* Kauê Silva 
+* Julia Brunetti: Ajudante
+* Julia Lopes: Digitador
+* Kauê Silva: Digitador
 * Pedro Henrique( gerente projeto) : Design
 
 Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
