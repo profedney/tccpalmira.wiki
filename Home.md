@@ -65,7 +65,7 @@ Componentes do grupo:
 
 Tema do TCC: Uso da informatica na educação 
 
-https://docs.google.com/document/d/1TQJ_z8Y0qvg_7bPV411Rp34FAy2go51z/edit?usp=sharing&ouid=116285988170928191339&rtpof=true&sd=true 
+https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sharing&ouid=116492427853975847601&rtpof=true&sd=true
 
 ## Grupo: M.J.A
 
