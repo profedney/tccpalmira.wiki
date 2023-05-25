@@ -40,6 +40,7 @@ Componentes do grupo:
 * Amanda Grazieli da Silva
 * Ana Julia Lopes Daboin(gerente projeto)
 * Kauan Enthony Martins Silva 
+* kanbam: https://trello.com/b/1r5r0XYs/tcc
 
 Tema do TCC: Inclusão Digital de Idosos
 
