@@ -52,14 +52,14 @@ LINK DO TRABALHO : https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7Fq
 Componentes do grupo: 
 
 * Amanda Terezinha Melo de Souza
-* Gabrielly Silva do Nascimento(gerente projeto)
-* Gabriel Henrique de Sena Silva
+* Gabrielly Silva do Nascimento 
+* Gabriel Henrique de Sena Silva (gerente projeto)
 * Otavio Marques Domingos 
 
 Tema do TCC: Crimes Digital
-link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x
-
-Link Kanbam: https://trello.com/invite/b/B20arR17/ATTI38071bb915f9b1ca0fafee86a2267cfd6525BE8B/tcc-erro-17715
+link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x br/>
+Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39bdb5c8e57A62EBB/tcc-planejamneto
+<br/> <br/>
 ## Grupo: Visionárias
 
 Componentes do grupo: 
@@ -68,9 +68,11 @@ Componentes do grupo:
 * Thaiany de Souza Furlan(pesquisa)
 * Giovanna Maria Carvalho Rodrigues(gerente de projeto)
 
-Tema do TCC: Uso da informatica na educação 
+Tema do TCC: Uso da informatica na educação <br/>
 
 https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sharing&ouid=116492427853975847601&rtpof=true&sd=true
+<br/>
+
 
 ## Grupo: M.J.A
 
