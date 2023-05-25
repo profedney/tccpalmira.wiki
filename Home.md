@@ -47,6 +47,7 @@ Componentes do grupo:
 Tema do TCC: Inclusão Digital de Idosos
 
 LINK DO TRABALHO : https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
+
 ## Grupo: ERRO 17715
 
 Componentes do grupo: 
@@ -57,7 +58,7 @@ Componentes do grupo:
 * Otavio Marques Domingos 
 
 Tema do TCC: Crimes Digital
-link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x br/>
+link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x <br/>
 Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39bdb5c8e57A62EBB/tcc-planejamneto
 <br/> <br/>
 ## Grupo: Visionárias
