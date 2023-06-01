@@ -64,11 +64,12 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 
 Componentes do grupo: 
 
-* Isabelly Lima Rabelo(projeto do jogo)
-* Thaiany de Souza Furlan(pesquisa)
-* Giovanna Maria Carvalho Rodrigues(gerente de projeto)
+* Isabelly Lima Rabelo (pesquisa)
+* Thaiany de Souza Furlan (pesquisa)
+* Giovanna Maria Carvalho Rodrigues (gerente de projeto)
+* Kauan Enthony (desenvolvedor do jogo)
 
-Tema do TCC: Uso da informatica na educação <br/>
+Tema do TCC: Uso da informática na educação <br/>
 
 https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sharing&ouid=116492427853975847601&rtpof=true&sd=true
 <br/>
