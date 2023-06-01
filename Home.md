@@ -39,8 +39,8 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 
 Componentes do grupo: 
 
-* Amanda Grazieli da Silva
-* Ana Julia Lopes Daboin(gerente projeto)
+* Amanda Grazieli da Silva(gerente do projeto)
+* Ana Julia Lopes Daboin
 * kanbam: https://trello.com/b/1r5r0XYs/tcc
 
 Tema do TCC: Inclusão Digital de Idosos
