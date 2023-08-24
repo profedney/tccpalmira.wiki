@@ -68,7 +68,7 @@ Componentes do grupo:
 * Isabelly Lima Rabelo (pesquisa)
 * Thaiany de Souza Furlan (pesquisa)
 * Giovanna Maria Carvalho Rodrigues (gerente de projeto)
-* Kauan Enthony (desenvolvedor do jogo)
+
 
 Tema do TCC: Uso da informática na educação <br/>
 
