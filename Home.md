@@ -4,7 +4,7 @@
 
 
 
-## Grupo: Code Wizards
+## Grupo1: Code Wizards
 
 Componentes do grupo:
 
@@ -17,7 +17,7 @@ Tema do TCC: APIs - Interface de Programação de Aplicação
 Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
 
 
-## Grupo: The Farmers
+## Grupo2: The Farmers
 
 Componentes do grupo:
 
@@ -35,7 +35,7 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Digitador: Gabriel Rodrigues
 * Designers de gráfico: Bruna e Thiago Dantas 
 
-## Grupo: Oldtech
+## Grupo3: Oldtech
 
 Componentes do grupo: 
 
@@ -48,7 +48,7 @@ Tema do TCC: Inclusão Digital de Idosos
 
 LINK DO TRABALHO : https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
 
-## Grupo: ERRO 17715
+## Grupo4: ERRO 17715
 
 Componentes do grupo: 
 
@@ -61,7 +61,9 @@ Tema do TCC: Crimes Digital
 link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x <br/>
 Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39bdb5c8e57A62EBB/tcc-planejamneto
 <br/> <br/>
-## Grupo: Visionárias
+
+
+## Grupo5: Visionárias
 
 Componentes do grupo: 
 
@@ -76,7 +78,7 @@ https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sh
 <br/>
 
 
-## Grupo: M.J.A
+## Grupo6: M.J.A
 
 Componentes do grupo: 
 
@@ -93,7 +95,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 * Digitadores: Melissa de Campos, João Vitor de Cerqueira
 * Pesquisador: Thiago Rodriguês
 
-## Grupo: J.J.K.P.
+## Grupo7: J.J.K.P.
 
 Componentes do grupo: 
 
