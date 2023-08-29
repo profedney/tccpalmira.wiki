@@ -5,6 +5,7 @@
 
 
 ## Grupo1: Code Wizards
+* Apresentação: 09/10/2023
 
 Componentes do grupo:
 
@@ -37,6 +38,7 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Designers de gráfico: Bruna e Thiago Dantas 
 
 ## Grupo3: Oldtech
+* Apresentação: 11/10/2023
 
 Componentes do grupo: 
 
@@ -50,6 +52,7 @@ Tema do TCC: Inclusão Digital de Idosos
 LINK DO TRABALHO : https://docs.google.com/document/d/1S9zvrSP7O4RwAfDalVNfSx7FquCQ1T2r/edit#
 
 ## Grupo4: ERRO 17715
+* Apresentação: 10/10/2023
 
 Componentes do grupo: 
 
@@ -74,6 +77,7 @@ https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sh
 
 
 ## Grupo6: M.J.A
+* Apresentação: 10/10/2023
 
 Componentes do grupo: 
 
@@ -91,6 +95,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 * Pesquisador: Thiago Rodriguês
 
 ## Grupo7: J.J.K.P.
+* Apresentação: 09/10/2023
 
 Componentes do grupo: 
 
