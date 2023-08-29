@@ -18,6 +18,7 @@ Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcb
 
 
 ## Grupo2: The Farmers
+* Apresentação: 09/10/2023
 
 Componentes do grupo:
 
