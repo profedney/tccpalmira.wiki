@@ -63,13 +63,7 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 <br/> <br/>
 
 
-## Grupo5: Visionárias
 
-Componentes do grupo: 
-
-* Isabelly Lima Rabelo (pesquisa)
-* Thaiany de Souza Furlan (pesquisa)
-* Giovanna Maria Carvalho Rodrigues (gerente de projeto)
 
 
 Tema do TCC: Uso da informática na educação <br/>
