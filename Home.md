@@ -13,6 +13,7 @@ Componentes do grupo:
 * Deivid Gomes Minelli - Designer
 * Lucas Moreno Lacerda (Gerente de Projeto) - Programador
 * Wagner Willian - Redator B
+* Nicolas Assunção - Designer
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
 Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
