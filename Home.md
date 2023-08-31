@@ -4,7 +4,7 @@
 
 
 
-## Grupo1: Code Wizards
+## Grupo 1: Code Wizards
 * Apresentação: 09/10/2023
 
 Componentes do grupo:
@@ -18,7 +18,7 @@ Tema do TCC: APIs - Interface de Programação de Aplicação
 Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
 
 
-## Grupo2: The Farmers
+## Grupo 2: The Farmers
 * Apresentação: 09/10/2023
 
 Componentes do grupo:
@@ -37,7 +37,7 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Digitador: Gabriel Rodrigues
 * Designers de gráfico: Bruna e Thiago Dantas 
 
-## Grupo3: Oldtech
+## Grupo 3: Oldtech
 * Apresentação: 11/10/2023
 
 Componentes do grupo: 
@@ -51,7 +51,7 @@ Tema do TCC: Inclusão Digital de Idosos
 
 LINK DO TRABALHO : https://docs.google.com/document/d/1kRVMHItU9v3GahfgmcktzSOpdqaI9oZAM2eJ6pFfme8/edit?usp=sharing
 
-## Grupo4: ERRO 17715
+## Grupo 4: ERRO 17715
 * Apresentação: 10/10/2023
 
 Componentes do grupo: 
@@ -69,7 +69,7 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 
 
 
-## Grupo5: Visionárias
+## Grupo 5: Visionárias
 * Apresentação: 10/10/2023
 
 Componentes do grupo: 
@@ -82,7 +82,7 @@ https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sh
 <br/>
 
 
-## Grupo6: M.J.A
+## Grupo 6: M.J.A
 * Apresentação: 10/10/2023
 
 Componentes do grupo: 
@@ -100,7 +100,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 * Digitadores: Melissa de Campos, João Vitor de Cerqueira
 * Pesquisador: Thiago Rodriguês
 
-## Grupo7: J.J.K.P.
+## Grupo 7: J.J.K.P.
 * Apresentação: 09/10/2023
 
 Componentes do grupo: 
@@ -113,3 +113,5 @@ Componentes do grupo:
 Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
 
 https://docs.google.com/document/d/10a5Mj_lynRKcnd77KCRHvBn1ohTcLfHL9MSVfaz-VQs/edit?usp=sharing
+
+## Grupo 8:
