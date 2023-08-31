@@ -70,6 +70,7 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 
 
 ## Grupo5: Visionárias
+* Apresentação: 10/10/2023
 
 Componentes do grupo: 
 
