@@ -28,6 +28,7 @@ Componentes do grupo:
 * Raquel Honorato Santana (gerente projeto)
 * Thiago Dantas Rodrigues da Silva
 * Gabriel Rodrigues dos Santos
+* Kauan Enthony Martins Silva
 
 Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
 https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
@@ -37,6 +38,7 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Gerente de projeto: Raquel
 * Digitador: Gabriel Rodrigues
 * Designers de gráfico: Bruna e Thiago Dantas 
+* Desenvolvedores: Raquel e Kauan
 
 ## Grupo 3: Oldtech
 * Apresentação: 11/10/2023
