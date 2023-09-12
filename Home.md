@@ -54,21 +54,7 @@ Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
 
 https://docs.google.com/document/d/10a5Mj_lynRKcnd77KCRHvBn1ohTcLfHL9MSVfaz-VQs/edit?usp=sharing
 
-## Grupo 3: Oldtech
-* Apresentação: 11/10/2023
 
-Componentes do grupo: 
-
-* Amanda Grazieli da Silva(gerente do projeto)
-* Ana Julia Lopes Daboin
-* Giovanna Maria Carvalho Rodrigues
-* Isabelly Lima Rabelo 
-* Thaiany de Souza Furlan 
-* kanbam: https://trello.com/b/1r5r0XYs/tcc
-
-Tema do TCC: Inclusão Digital de Idosos
-
-LINK DO TRABALHO : https://docs.google.com/document/d/1kRVMHItU9v3GahfgmcktzSOpdqaI9oZAM2eJ6pFfme8/edit?usp=sharing
 
 ## Grupo 4: ERRO 17715
 * Apresentação: 10/10/2023
@@ -118,6 +104,24 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 * Gerente de Projetos: Julia de Souza Gomes
 * Digitadores: Melissa de Campos, João Vitor de Cerqueira
 * Pesquisador: Thiago Rodriguês
+
+
+
+## Grupo 3: Oldtech
+* Apresentação: 11/10/2023
+
+Componentes do grupo: 
+
+* Amanda Grazieli da Silva(gerente do projeto)
+* Ana Julia Lopes Daboin
+* Giovanna Maria Carvalho Rodrigues
+* Isabelly Lima Rabelo 
+* Thaiany de Souza Furlan 
+* kanbam: https://trello.com/b/1r5r0XYs/tcc
+
+Tema do TCC: Inclusão Digital de Idosos
+
+LINK DO TRABALHO : https://docs.google.com/document/d/1kRVMHItU9v3GahfgmcktzSOpdqaI9oZAM2eJ6pFfme8/edit?usp=sharing
 
 
 
