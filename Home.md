@@ -40,7 +40,7 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Designers de gráfico: Bruna e Thiago Dantas 
 * Desenvolvedores: Raquel e Kauan
 
-## Grupo 7: J.J.K.P.
+## Grupo 3: J.J.K.P.
 * Apresentação: 09/10/2023
 
 Componentes do grupo: 
@@ -107,7 +107,7 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 
 
 
-## Grupo 3: Oldtech
+## Grupo 7: Oldtech
 * Apresentação: 11/10/2023
 
 Componentes do grupo: 
@@ -125,4 +125,4 @@ LINK DO TRABALHO : https://docs.google.com/document/d/1kRVMHItU9v3GahfgmcktzSOpd
 
 
 
-## Grupo 8:
+
