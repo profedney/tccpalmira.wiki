@@ -40,6 +40,20 @@ kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c4
 * Designers de gráfico: Bruna e Thiago Dantas 
 * Desenvolvedores: Raquel e Kauan
 
+## Grupo 7: J.J.K.P.
+* Apresentação: 09/10/2023
+
+Componentes do grupo: 
+
+* Julia Brunetti: Design
+* Julia Lopes: Pesquisadora
+* Kauê Silva: Digitador
+* Pedro Henrique( gerente projeto) : Design
+
+Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
+
+https://docs.google.com/document/d/10a5Mj_lynRKcnd77KCRHvBn1ohTcLfHL9MSVfaz-VQs/edit?usp=sharing
+
 ## Grupo 3: Oldtech
 * Apresentação: 11/10/2023
 
@@ -105,18 +119,6 @@ https://seducsp-my.sharepoint.com/:w:/g/personal/00001098423392sp_aluno_educacao
 * Digitadores: Melissa de Campos, João Vitor de Cerqueira
 * Pesquisador: Thiago Rodriguês
 
-## Grupo 7: J.J.K.P.
-* Apresentação: 09/10/2023
 
-Componentes do grupo: 
-
-* Julia Brunetti: Design
-* Julia Lopes: Pesquisadora
-* Kauê Silva: Digitador
-* Pedro Henrique( gerente projeto) : Design
-
-Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
-
-https://docs.google.com/document/d/10a5Mj_lynRKcnd77KCRHvBn1ohTcLfHL9MSVfaz-VQs/edit?usp=sharing
 
 ## Grupo 8:
