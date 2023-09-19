@@ -74,17 +74,7 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 
 
 
-## Grupo 5: Visionárias
-* Apresentação: 10/10/2023
 
-Componentes do grupo: 
-
-* Isabelly Lima Rabelo (pesquisa)
-* Thaiany de Souza Furlan (pesquisa)
-Tema do TCC: Uso da informática na educação <br/>
-
-https://docs.google.com/document/d/1eAQA-tP0uYgHb2ZgjTCds57SU2F0onKL/edit?usp=sharing&ouid=116492427853975847601&rtpof=true&sd=true
-<br/>
 
 
 ## Grupo 6: M.J.A
