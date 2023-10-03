@@ -66,7 +66,7 @@ Componentes do grupo:
 * Gabriel Henrique de Sena Silva (gerente projeto)
 * Otavio Marques Domingos 
 
-Tema do TCC: Crimes Digital
+Tema do TCC: Equilíbrio entre a ética cultura hacker e a etica na lei
 link TCC: https://1drv.ms/w/s!An2EMBLL1SsAgShDh24FST35B43x <br/>
 Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39bdb5c8e57A62EBB/tcc-planejamneto
 <br/> <br/>
