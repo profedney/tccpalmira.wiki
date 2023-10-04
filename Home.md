@@ -34,6 +34,7 @@ Tema do TCC: Desenvolvimento Sustentável- Fazendas Verticais
 https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/edit?usp=sharing
 
 kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c454DB4411B/kanban-quadro-modelo
+* Site: https://greenworldbr.000webhostapp.com/
 
 * Gerente de projeto: Raquel
 * Digitador: Gabriel Rodrigues
