@@ -9,14 +9,14 @@
 
 Componentes do grupo:
 
-* Abner Jezrrel - Redator A
+* Abner Jezrrel - Redator
 * Deivid Gomes Minelli - Designer
 * Nicolas Assunção - Designer
 * Lucas Moreno Lacerda (Gerente de Projeto) - Programador
-* Wagner Willian - Redator B
+* Wagner Willian - Redator
 
 Tema do TCC: APIs - Interface de Programação de Aplicação
-Link do Trabalho: https://docs.google.com/document/d/1jFpYsN7Es1lZ9pvLXR7zQvfWcboiq475XPmiajN4aes/edit?usp=sharing
+Link do Trabalho: https://docs.google.com/document/d/1_LGxvtkLi2d9r3tgScTsh9uBa6yvlYwAxQiDcsYOm8U/edit?usp=sharing
 
 
 ## Grupo 2: The Farmers
