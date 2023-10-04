@@ -15,9 +15,9 @@ Componentes do grupo:
 * Lucas Moreno Lacerda (Gerente de Projeto) - Programador
 * Wagner Willian - Redator
 
-Tema do TCC: APIs - Interface de Programação de Aplicação
+Tema do TCC: APIs e seu uso na Tecnologia Moderna
 
-Link do Trabalho: https://docs.google.com/document/d/1_LGxvtkLi2d9r3tgScTsh9uBa6yvlYwAxQiDcsYOm8U/edit?usp=sharing
+Link do Projeto Teórico: https://docs.google.com/document/d/1_LGxvtkLi2d9r3tgScTsh9uBa6yvlYwAxQiDcsYOm8U/edit?usp=sharing
 
 
 ## Grupo 2: The Farmers
