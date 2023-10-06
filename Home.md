@@ -59,7 +59,7 @@ https://docs.google.com/document/d/10a5Mj_lynRKcnd77KCRHvBn1ohTcLfHL9MSVfaz-VQs/
 
 
 ## Grupo 4: ERRO 17715
-* Apresentação: 10/10/2023
+* Apresentação: 11/10/2023
 
 Componentes do grupo: 
 
@@ -80,7 +80,7 @@ Link Kanbam: https://trello.com/invite/b/WwNGIEC2/ATTI321e1d2502b84fb51c1c68b39b
 
 
 ## Grupo 6: M.J.A
-* Apresentação: 10/10/2023
+* Apresentação: 11/10/2023
 
 Componentes do grupo: 
 
