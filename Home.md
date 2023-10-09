@@ -21,9 +21,9 @@ Link do Projeto Teórico: https://docs.google.com/document/d/1_LGxvtkLi2d9r3tgSc
 Link do Projeto Prático: https://code-wizards.azurewebsites.net/
 
 Repositórios do Projeto Prático
-- https://github.com/PortalSoap/code-wizards-api
-- https://github.com/PortalSoap/code-wizards-front-end
-- https://github.com/PortalSoap/code-wizards-website
+- API de Anotações [https://github.com/PortalSoap/code-wizards-api]
+- Front-end do Projeto [https://github.com/PortalSoap/code-wizards-front-end]
+- Back-end do Projeto [https://github.com/PortalSoap/code-wizards-website]
 
 ## Grupo 2: The Farmers
 * Apresentação: 09/10/2023
