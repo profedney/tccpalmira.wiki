@@ -41,6 +41,7 @@ https://docs.google.com/document/d/1jvPEZHkVKPwJHXaDC3IDrgrFmHLls4goIQiyx0ck2os/
 
 kanban: https://trello.com/invite/b/NJLzi9x1/ATTI356d65f7f9d842f872d1dd9d92288c454DB4411B/kanban-quadro-modelo
 * Site: https://greenworldbr.000webhostapp.com/
+slides:https://docs.google.com/presentation/d/1tceM3vz-FJLiQW7QOTW8wi8EfzkvKIv7/edit?usp=sharing&ouid=106368247564340908351&rtpof=true&sd=true
 
 * Gerente de projeto: Raquel
 * Digitador: Gabriel Rodrigues
