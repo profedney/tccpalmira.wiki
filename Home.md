@@ -63,7 +63,6 @@ Tema do TCC: As vantagens e desafios por trás da tecnologia na educação
 https://docs.google.com/document/d/1Eu8kHXu7z5D65oalY_hf1i3N5P7a6uKj/edit?usp=sharing&ouid=104363172090913707611&rtpof=true&sd=true
 
 
-
 ## Grupo 4: ERRO 17715
 * Apresentação: 11/10/2023
 
