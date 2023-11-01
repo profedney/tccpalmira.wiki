@@ -121,5 +121,9 @@ Tema do TCC: Inclusão Digital de Idosos
 LINK DO TRABALHO : https://docs.google.com/document/d/1kRVMHItU9v3GahfgmcktzSOpdqaI9oZAM2eJ6pFfme8/edit?usp=sharing
 
 
+## kauan alexandre ferreira
+https://docs.google.com/document/d/1VfAq1ShlapEFy_wZ2p81RJY-nuCjPPPE/edit?usp=sharing&ouid=110288299975368755222&rtpof=true&sd=true
+
+
 
 
